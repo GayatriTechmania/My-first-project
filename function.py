@@ -13,4 +13,4 @@ params = {
 response = requests.get(url, headers=headers, params=params)
 
 print(response.status_code)
-print(response.json())
+print(response.json()) 
